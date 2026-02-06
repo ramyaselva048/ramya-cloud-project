@@ -1,48 +1,69 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Login Page</title>
-    <style>
-        body {
-            font-family: Arial;
-            background-color: #e3f2fd;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-        }
-        .login-box {
-            background: white;
-            padding: 25px;
-            border-radius: 10px;
-            box-shadow: 0 0 10px gray;
-        }
-        input {
-            width: 200px;
-            padding: 8px;
-            margin: 8px 0;
-        }
-        button {
-            width: 100%;
-            padding: 8px;
-            background-color: #2196f3;
-            color: white;
-            border: none;
-            cursor: pointer;
-        }
-    </style>
+<title>Login</title>
+<style>
+body{
+  font-family: Arial;
+  background:#4facfe;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+.box{
+  background:white;
+  padding:30px;
+  border-radius:10px;
+  text-align:center;
+}
+input{
+  width:90%;
+  padding:10px;
+  margin:8px;
+}
+button{
+  padding:10px;
+  width:100%;
+  background:#4facfe;
+  color:white;
+  border:none;
+}
+a{
+  color:blue;
+  cursor:pointer;
+}
+</style>
 </head>
+
 <body>
 
-<div class="login-box">
-    <h2>Cloud Login</h2>
+<div class="box">
+<h2>Login</h2>
 
-    <form action="upload.html">
-        <input type="text" placeholder="Username" required><br>
-        <input type="password" placeholder="Password" required><br><br>
-        <button type="submit">Login</button>
-    </form>
+<input type="text" id="user" placeholder="Username">
+<input type="password" id="pass" placeholder="Password">
+
+<button onclick="login()">Login</button>
+
+<p>New User? <a href="signup.html">Signup Here</a></p>
+
+<p id="msg"></p>
+
 </div>
+
+<script>
+function login(){
+  var u=document.getElementById("user").value;
+  var p=document.getElementById("pass").value;
+
+  if(u=="admin" && p=="1234"){
+    window.location="upload.html";
+  }else{
+    document.getElementById("msg").innerHTML="Invalid Login";
+  }
+}
+</script>
 
 </body>
 </html>

@@ -1,0 +1,107 @@
+{
+  "theme": "Light/Dark",
+  "archetype": "4 (Swiss & High-Contrast)",
+  "typography": {
+    "fonts_import": "@import url('https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@400,800&f[]=satoshi@400,500,700&display=swap'); @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono&display=swap');",
+    "headings": {
+      "family": "'Cabinet Grotesk', sans-serif",
+      "weights": ["400", "800"],
+      "tracking": "tracking-tight"
+    },
+    "body": {
+      "family": "'Satoshi', sans-serif",
+      "weights": ["400", "500", "700"],
+      "tracking": "tracking-normal"
+    },
+    "mono": {
+      "family": "'JetBrains Mono', monospace",
+      "weights": ["400"],
+      "tracking": "tracking-tight"
+    },
+    "scale": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl leading-none",
+      "h2": "text-2xl sm:text-3xl lg:text-4xl leading-tight",
+      "h3": "text-xl sm:text-2xl leading-snug",
+      "h4": "text-lg sm:text-xl",
+      "body": "text-base",
+      "label": "text-xs uppercase tracking-[0.2em]"
+    }
+  },
+  "colors": {
+    "light": {
+      "--background": "0 0% 100%",
+      "--foreground": "240 10% 4%",
+      "--surface": "240 5% 96%",
+      "--border": "240 6% 90%",
+      "--primary": "223 100% 33%",
+      "--primary-foreground": "0 0% 100%",
+      "--accent-ai": "51 100% 50%",
+      "--accent-ai-foreground": "240 10% 4%",
+      "--destructive": "4 100% 57%",
+      "--destructive-foreground": "0 0% 100%"
+    },
+    "dark": {
+      "--background": "240 10% 4%",
+      "--foreground": "0 0% 98%",
+      "--surface": "240 6% 10%",
+      "--border": "240 5% 15%",
+      "--primary": "217 91% 60%",
+      "--primary-foreground": "0 0% 100%",
+      "--accent-ai": "51 100% 50%",
+      "--accent-ai-foreground": "240 10% 4%",
+      "--destructive": "0 84% 60%",
+      "--destructive-foreground": "0 0% 100%"
+    }
+  },
+  "layout": {
+    "spacing": "Generous (p-6 to p-12 for containers, to give breathing room).",
+    "grid": "Control Room Mode (grid-cols-1 md:grid-cols-4 lg:grid-cols-6, gap-4 to gap-6).",
+    "borders": "1px sharp solid borders. Radius max 4px (rounded-sm) globally. No heavily rounded corners."
+  },
+  "page_layouts": {
+    "login_signup": "Split-screen layout. Left: full-height immersive generated background image. Right: purely functional, minimalist centered form without a container card. Sharp inputs.",
+    "dashboard": "Sidebar + Content. Sidebar (w-64) has stark lines, navigation, and storage meter at the bottom. Main content uses 'Control Room' bento grid with a grid/list toggle in the header.",
+    "upload_dropzone": "Positioned at the top of the dashboard or inside a modal. Uses 'Tracing Beam' effect (dashed border with subtle animation). Generous internal padding (p-12).",
+    "file_preview_modal": "Glassmorphism background (backdrop-blur-xl bg-black/60). Modal body is a crisp, solid rectangle (2-column: media on left, metadata/tags on right).",
+    "profile": "Single column, max-w-2xl. Monochromatic inputs, stark text, avatars have 0px radius (square) or very subtle 4px.",
+    "activity_log": "Strict tabular layout (border-collapse). No alternating bg colors. 1px bottom border on rows. Mono font for dates and IPs."
+  },
+  "components": {
+    "file_card": "Cardless feel: Flat surface, 1px subtle border, sharp or 4px radius. Hover state: -translate-y-1, shadow-lg, border-primary. No nested heavy shadows.",
+    "ai_tag_chip": "Solid Warning Yellow (accent-ai) background, Black text. High-contrast, sharp edges.",
+    "duplicate_badge": "Signal Red outline and text, transparent background. Uppercase tight tracking.",
+    "progress_bar": "Sharp edges, flat primary color fill, zero gradient.",
+    "toast": "Solid black (light mode) or solid white (dark mode) for stark contrast. Sharp edges.",
+    "storage_meter": "Thin minimal line graph or progress bar inside the sidebar. Use primary color."
+  },
+  "motion": {
+    "hover": "Explicit text and border color changes. Hovered cards lift up slightly.",
+    "page_transition": "Fade in with a subtle 10px Y-axis lift.",
+    "stagger": "Dashboard grids and list items load with a staggered entrance delay (0.05s)."
+  },
+  "icons": {
+    "library": "lucide-react",
+    "style": "Crisp, 1.5 stroke width, clean."
+  },
+  "media": {
+    "auth_background": "https://static.prod-images.emergentagent.com/jobs/dd4d4b75-6812-4c65-a8e2-cc427b209c49/images/0cf9623b8976edbe5c8da4840b16422691101227a4f39b0e5901e008d8101058.png",
+    "empty_state_folder": "https://static.prod-images.emergentagent.com/jobs/dd4d4b75-6812-4c65-a8e2-cc427b209c49/images/e3f52e757cc4f28835ea75dc20b88748cb5ef1addf1f64d01919ee61a5141561.png",
+    "ai_scan_visual": "https://static.prod-images.emergentagent.com/jobs/dd4d4b75-6812-4c65-a8e2-cc427b209c49/images/491e0d4be0fd354c30e515d90f85796b3182336370a1919bec8eb6421738b05b.png",
+    "avatars": [
+      "https://images.pexels.com/photos/36053652/pexels-photo-36053652.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.unsplash.com/photo-1657180881998-c8a03ef22695?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA0MTJ8MHwxfHNlYXJjaHwyfHxwcm9mZXNzaW9uYWwlMjBhdmF0YXIlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NzY1MjQwMjN8MA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1581841064838-a470c740e8ee?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA0MTJ8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBhdmF0YXIlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NzY1MjQwMjN8MA&ixlib=rb-4.1.0&q=85"
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Load Cabinet Grotesk, Satoshi, and JetBrains Mono fonts and map them in tailwind.config.js.",
+    "Map the CSS variables from the colors section into your Tailwind config base layer. Use HSL values provided.",
+    "Strip default Shadcn heavy border-radius (use 0px or 4px max everywhere) to match the Swiss Brutalist aesthetic.",
+    "Implement pure HTML/Tailwind structured views using grids for the dashboard. Do not over-rely on pre-made heavy card components.",
+    "Ensure 'data-testid' is attached to EVERY interactive element (buttons, links, form inputs, toggles, rows).",
+    "Do NOT use Space Grotesk, Inter, or default Tailwind fonts.",
+    "For the Dropzone, use framer-motion or CSS animations to create a 'Tracing Beam' or active dashboard style upload feel.",
+    "Strictly follow the Accent AI color (Warning Yellow) for auto-tagging chips to maintain the high-contrast identity.",
+    "Do NOT use placeholders for images. Always use the media URLs provided in this file."
+  ]
+}
